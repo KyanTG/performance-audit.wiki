@@ -39,5 +39,26 @@ Zoals bij de mobile is dezelfde Diagnostic toegewezen.
 <img width="508" alt="Screenshot 2025-04-15 at 14 50 30" src="https://github.com/user-attachments/assets/dbb1713a-1a1e-465c-8f3c-418ff93b16b6" />
 
 
+## Pagespeed Insights
+
+### Mobile
+
+Zoals hieronder te zien zijn de resultaten redelijk gelijk, het grootste verschil zit in de **Speed Index**. Voor de rest is alles redelijk gelijk!
+
+<img width="1509" alt="Screenshot 2025-04-15 at 14 53 32" src="https://github.com/user-attachments/assets/b1c95619-37bd-42ff-bc04-8eba2b966c9a" />
+
+### Desktop
+
+Zoals hieronder te zijn zijn de resultaten weer redelijk gelijk, weinig verschil met de Lighthouse test.
+
+<img width="1509" alt="Screenshot 2025-04-15 at 14 55 42" src="https://github.com/user-attachments/assets/99bd9ac3-4bd8-4ba5-8e98-c8ff5a5b3c88" />
+
+## WebPageTest
+
+### Waterfall 
+
+Aan de hand van deze image hieronder duurt het laden van javascript en plaatjes het allerlangste, dit omdat deze de hoogste MS hebben en vooral de ws.clarity plaatjes zitten op de langste laadtijd. Ook de facebook HTML doet er erg lang over.
+
+<img width="519" alt="Screenshot 2025-04-15 at 15 05 13" src="https://github.com/user-attachments/assets/741d8541-5968-45f5-abc0-2f195d4941fb" />
 
 
