@@ -16,13 +16,28 @@ Zoals hieronder te zien is de performance van de website op mobile niet bepaald 
 
 **Diagnostics**
 
-Zoals hieronder te zien waren er veel problemen die zorgen voor de traagheid, de **Largest Contentful Paint Element** ( hierboven uitgelegd wat dat is ) komt door de afbeelding op de achtergrond. De **Enable Text Compression** houdt in dat text-based resources gecompressed moeten worden zodat de total network bytes minder worden. De **Eliminate Render-Blocking Recources** houdt in dat bepaalde resources de First Paint van de website blokkeren, dit kan je weghalen door alleen critical CSS / JS mee te geven. De **Reduce Unused CSS** houdt in dat je onnodige CSS regels kan weghalen voor een snellere laadtijd. De **Reduce Unused JS** houdt in dat je onnodige Javascript kan weghalen voor een snellere laadtijd.
+Zoals hieronder te zien waren er veel problemen die zorgen voor de traagheid, de **Largest Contentful Paint Element** ( hierboven uitgelegd wat dat is ) komt door de afbeelding op de achtergrond. De **Enable Text Compression** houdt in dat text-based resources gecompressed moeten worden zodat de total network bytes minder worden. De **Eliminate Render-Blocking Recources** houdt in dat bepaalde resources de First Paint van de website blokkeren, dit kan je weghalen door alleen critical CSS / JS mee te geven. De **Reduce Unused CSS** houdt in dat je onnodige CSS regels kan weghalen voor een snellere laadtijd. De **Reduce Unused JS** houdt in dat je onnodige Javascript kan weghalen voor een snellere laadtijd. De Minify CSS heb ik geen idee er staat niks bij. 
 
 <img width="495" alt="Screenshot 2025-04-15 at 12 21 44" src="https://github.com/user-attachments/assets/7488392d-a3f6-40c5-b3e1-bc1fb76e4a44" />
 
 
 
 
-
-
 ### Desktop 
+
+**Metrics en Score**
+
+Zoals hieronder te zien is de score van desktop een stuk beter dan van de mobile, zo is er op desktop 83/100. Ook is er maar 1 rode metrics namelijk weer de **Largest Contentful Paint**, deze is dit keer wel een stuk sneller namelijk ipv 12 seconden doet ie er nu 2.6 seconde over. Ook is dit keer de **First Contentful Paint** veel sneller namelijk ipv 4.3 seconden maar 0.8 seconden.
+
+<img width="1512" alt="Screenshot 2025-04-15 at 14 45 12" src="https://github.com/user-attachments/assets/e3d95a84-11ce-44c5-8ce1-c98a7354f441" />
+<img width="508" alt="Screenshot 2025-04-15 at 14 49 06" src="https://github.com/user-attachments/assets/500b71ae-4302-4f29-9ab8-99a071f1cded" />
+
+**Diagnostics**
+
+Zoals bij de mobile is dezelfde Diagnostic toegewezen.
+
+<img width="508" alt="Screenshot 2025-04-15 at 14 50 30" src="https://github.com/user-attachments/assets/dbb1713a-1a1e-465c-8f3c-418ff93b16b6" />
+
+
+
+
